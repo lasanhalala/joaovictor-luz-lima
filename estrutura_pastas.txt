@@ -1,0 +1,6 @@
+portfolio-web/
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+└── modelo_entrega.docx.txt

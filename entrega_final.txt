@@ -1,0 +1,92 @@
+CENTRO UNIVERSITÁRIO INTERNACIONAL UNINTER
+
+ESCOLA SUPERIOR POLITÉCNICA
+
+CURSO: Sistemas para Internet
+
+NOME DA DISCIPLINA: Fundamentos da Programação Web
+
+ATIVIDADE PRÁTICA
+
+JOÃO VICTOR DA LUZ LIMA, RU
+
+CIDADE-ESTADO: Curitiba - PR
+
+ANO: 2026
+
+1. LINKS OBRIGATÓRIOS
+
+1.1. Link do Site Publicado (Hospedagem):
+https://joaovictor-luz.github.io/joaovictor-luz-lima/
+
+OBS: Este link só funcionará após criar o repositório no GitHub e ativar o GitHub Pages.
+
+1.2. Link do Repositório GitHub:
+https://github.com/joaovictor-luz/joaovictor-luz-lima
+
+OBS: Este link deve dar acesso ao código-fonte no repositório público após o repositório ser criado.
+
+2. ESTRUTURA DE PASTAS DO PROJETO
+
+portfolio-web/
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+└── modelo_entrega.docx.txt
+
+3. PRINTS DAS PÁGINAS/SEÇÕES DO SITE
+
+IMPORTANTE: Em todos os prints, certifique-se de que o endereço do site esteja visível na barra de navegação do navegador (não pode conter 127.0.0.1 ou localhost).
+
+3.1. Página/Seção: Sobre Mim
+
+[Inserir print da página "Sobre Mim" aqui]
+
+3.2. Página/Seção: Formação
+
+[Inserir print da página "Formação" aqui]
+
+3.3. Página/Seção: Portfólio
+
+[Inserir print da página "Portfólio" aqui]
+
+3.4. Página/Seção: Contato
+
+[Inserir print da página "Contato" com formulário aqui]
+
+4. CÓDIGO-FONTE COMPLETO
+
+Incluir o código completo abaixo SOMENTE se você NÃO conseguir publicar corretamente seu site na internet. Caso contrário, os prints das páginas são suficientes.
+
+4.1. Nome do arquivo: index.html
+
+[Colar o código HTML aqui, se necessário]
+
+4.2. Nome do arquivo: styles.css
+
+[Colar o código CSS aqui, se necessário]
+
+4.3. Nome do arquivo: script.js
+
+[Colar o código JavaScript aqui, se necessário]
+
+5. OBSERVAÇÕES IMPORTANTES
+
+5.1. Não há recuperação de trabalhos;
+
+5.2. Se o link do site não abrir no navegador: decréscimo de 50% da nota;
+
+5.3. Link errado: nota zero (sem possibilidade de correção);
+
+5.4. Código idêntico ao de outro aluno: nota zero.
+
+6. CRITÉRIOS DE AVALIAÇÃO
+
+6.1. 50% da nota: Site publicado e acessível na internet. Igual a 50 pontos.
+
+6.2. 10% da nota: Código-fonte no repositório Github público. Igual a 10 pontos;
+
+6.3. 40% da nota: Implementação das 4 seções (10% cada). Igual a 40 pontos;
+
+Total: 100 pontos

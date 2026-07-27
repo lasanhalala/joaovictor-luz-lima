@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfólio pessoal com informações sobre formação, projetos e contato." />
+    <title>Portfólio Pessoal | João Victor</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#sobre">João Victor</a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal">
+        <a href="#sobre">Sobre mim</a>
+        <a href="#formacao">Formação</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alternar tema">
+        🌙
+      </button>
+    </header>
+
+    <main>
+      <section id="sobre" class="hero section">
+        <div class="hero-content">
+          <p class="eyebrow">Desenvolvedora web em formação</p>
+          <h1>Olá, eu sou João Victor.</h1>
+          <p>
+            Sou estudante de Sistemas para Internet e estou construindo minha trajetória na
+            área de desenvolvimento web com foco em interfaces claras, acessíveis e funcionais.
+          </p>
+          <a class="button" href="#contato">Fale comigo</a>
+        </div>
+
+        <div class="hero-card">
+          <h2>Sobre mim</h2>
+          <p>
+            Gosto de aprender novas tecnologias, resolver problemas com lógica e transformar ideias em
+            experiências digitais simples e bonitas.
+          </p>
+          <ul>
+            <li>🎧 Música e podcasts</li>
+            <li>📚 Leitura e estudo contínuo</li>
+            <li>☕ Café e programação</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="formacao" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Minha trajetória</p>
+          <h2>Formação</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="info-card">
+            <h3>Formação acadêmica</h3>
+            <p>
+              Curso técnico em Desenvolvimento de Sistemas e formação em andamento em Sistemas para Internet.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Cursos complementares</h3>
+            <p>
+              HTML5, CSS3, JavaScript, UX básico e fundamentos de design responsivo.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <h3>Idiomas</h3>
+            <p>
+              Inglês intermediário, com foco em leitura técnica e compreensão de documentação.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Projetos</p>
+          <h2>Portfólio</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="project-card">
+            <h3>Landing Page</h3>
+            <p>Criação de página institucional com estrutura semântica e foco em conversão.</p>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Site de Notícias</h3>
+            <p>Interface responsiva com navegação intuitiva e conteúdo organizado em blocos.</p>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+          </article>
+
+          <article class="project-card">
+            <h3>Aplicativo de Tarefas</h3>
+            <p>Desenvolvimento front-end com interação em JavaScript para gerenciamento simples.</p>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">Ver projeto</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contato" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Entre em contato</p>
+          <h2>Contato</h2>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <label for="name">Nome</label>
+          <input id="name" name="name" type="text" placeholder="Seu nome" />
+
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="seu@email.com" />
+
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem"></textarea>
+
+          <button class="button" type="submit">Enviar mensagem</button>
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 João Victor — Portfólio pessoal.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
